@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    margin: 0;
+}
+.home-background {
+    background-image: url(../assets/pokemon_img.png);
+    background-repeat: no-repeat;
+    background-size: 63vh;
+    min-height: 100vh;
+}
+
+.pokebola{
+    height: 10rem;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem;
+    width: 90vw;         
+    max-width: 1200px;   
+    min-height: 12rem;   
+    margin: 0 auto;      
+    position: relative;   
+    z-index: 2;   
+    top: -5.5rem;            
+}
+h1{
+    margin: 0;
+}
+
+.pokebola{
+    margin: 0;
+}
+
+.container > * {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.descricao {
+    background-color: #8B2E2E;
+    color: white;
+    width: 30rem;
+    margin: 0 auto;
+    padding: 1rem 0;
+    text-align: center;
+    position: relative;
+    top: -28.5rem;         
+    z-index: 1;           
+    border-radius: 0.5rem;
+}
+
+button{
+    background-color: #8B2E2E;
+    color: white;
+    border: #8B2E2E;
+    height: 3rem;
+    cursor: pointer;
+    margin-left: 2rem;
+}
+
+.btnCadastrar {
+    margin-top: .8rem;
+    margin-left: 0;
+    width: 10rem;
+    cursor: pointer;
+}
+
+.btnAcessar {
+    display: block;
+    margin: 1.5rem auto 0 auto;
+    width: 7rem;
+    height: 3rem;
+    top: 0;
+    margin-left: 0;
+    cursor: pointer;
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+    padding-top: 1rem;
+    height: 3rem;
+    background-color: #FFD54F;
+}
+.links {
+    padding: 0;
+    margin: 0;
+}
+.links li {
+    display: inline-block;
+    margin-right: 1rem;
+}
+
+button,
+.links a {
+    background-color: #8B2E2E;
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.links a.active,
+.links a:hover {
+    background-color: #A94444;
+    color: #fff;
+}
